@@ -1,0 +1,7 @@
+DB truoc == DB sau TC2: True
+API chuyen #4->Truc: 409 {'error': 'Phòng đã có người đặt trong giờ này'}
+API chuyen #4->Sen (cung phong): 400 {'error': 'Lịch đang ở phòng này rồi'}
+API phong khong ton tai: 404 {'error': 'Không tìm thấy phòng'}
+API thieu roomId: 400 {'error': 'Thông tin chưa hợp lệ'}
+API lich #2 da huy: 404 {'error': 'Không tìm thấy'}
+API cham dau mut (Mai 15:30-16:30 vs 14:00-15:30): 200 {'id': 7, 'roomId': 3, 'roomName': 'Phòng Mai', 'owner': 'Nam', 'title': 'Demo cho khách', 'date': '2026-12-15', 'startTime': '14:00', 'endTime': '15:30'}
